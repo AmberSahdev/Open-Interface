@@ -44,7 +44,7 @@ class Gemini:
         message_content = [
             {"text": self.context + request_data + "\n\nHere is a screenshot of the user's screen:"},
             {"inline_data": {
-                "mime_type": "image/jpeg",
+                "mime_type": "image/png",
                 "data": base64_img,
             }},
         ]
